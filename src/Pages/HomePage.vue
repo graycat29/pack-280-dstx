@@ -216,6 +216,8 @@ import mainImage25 from '@/assets/home/main-image-25.jpg'
 import mainImage26 from '@/assets/home/main-image-26.jpg'
 import mainImage27 from '@/assets/home/main-image-27.jpg'
 import mainImage28 from '@/assets/home/main-image-28.jpg'
+import mainImage29 from '@/assets/home/main-image-29.jpg'
+import mainImage30 from '@/assets/home/main-image-30.jpg'
 
 export default ({
 	name: 'HomePage',
@@ -253,6 +255,8 @@ export default ({
 		
 		// Carousel images with imported image paths
 		const carouselImages = ref([
+			{ src: mainImage29, alt: 'Cub Scout Pack 280 Image 29' },
+			{ src: mainImage30, alt: 'Cub Scout Pack 280 Image 30' },
 			{ src: mainImage28, alt: 'Cub Scout Pack 280 Image 28' },
 			{ src: mainImage27, alt: 'Cub Scout Pack 280 Image 27' },
 			{ src: mainImage26, alt: 'Cub Scout Pack 280 Image 26' },
